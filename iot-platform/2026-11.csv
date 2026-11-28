@@ -43,3 +43,23 @@ Date,Task,Details,Hours
 2026-11-20,Device MQTT commands,"Commands to Tasmota devices from the right-click menu (and a button on phones and the device page): Check Now, Set TelePeriod, device and network information (Status 0 / 5), device name, Restart and Reset. The device's answer is shown, every command is recorded in History, and the Tasmota simulator answers commands for testing.",5
 2026-11-20,Device console,"Terminal-style console for a device (master admin): type any Tasmota command and see the raw answer, with earlier commands recalled. On phones a full-screen terminal that types at the prompt, fits above the keyboard and keeps the keyboard open, with one-tap quick commands.",3
 2026-11-20,Battery sensors and Check Now,Mark a sensor as a battery with full (100%) and empty (0%) voltages; cards and the sensor page show the level in % with a battery icon. Check Now added to the sensor menu.,2
+2026-11-23,Sensor cards,"Values on sensor cards, the sensor page and the hover preview always use the status color, green for OK.",1
+2026-11-23,User page,Add User in Assigned Locations: opens Create User in the same group with the same locations already ticked.,1
+2026-11-24,Live sensor values,"Connected Devices, All Group Dashboard and the User page re-read opened sensors' values every 30 seconds, so cards no longer turn gray while their sensors are still reporting.",3
+2026-11-24,Locations list,"Sortable Location Name, Group, Sensors and Users columns. Users column lists who is assigned to each location. Right-click (long-press on phones) to open, edit or add users; the Add User form matches Create User.",5
+2026-11-24,Groups and Alerts,"Sortable Group Name, Owner, Locations, Users, Devices and Sensors columns on Groups. Clear All Resolved and Send notification on their own row under the Alerts filters.",1
+2026-11-24,User page,Edit Location and + Add Location buttons in Assigned Locations.,1
+2026-11-25,Alert emails: open in app,"Sensor alert emails get an Open sensor link that opens the sensor in the Android app when installed (Android App Links), or on the website otherwise.",3
+2026-11-25,Connected Devices,"Correct sensor status counts (only devices still connected), refreshed every minute. A status filter opens every matching device and shows only its sensors in that state.",3
+2026-11-25,Sensor cards and charts,Device MAC and sensor ID on every card. Trend chart value axis zooms to the readings so small changes are visible. Card mini chart matches the hover preview chart.,3
+2026-11-25,User page: Add Map,+ Add Map button opens a new blank map for one of the user's locations.,1
+2026-11-26,Per-sensor chart timeframe,"Each sensor can have its own chart timeframe, set from the sensor menu for one or many sensors. It sets the card chart, hover preview and the sensor page's Trend chart. Trend chart draws straight lines between readings.",5
+2026-11-26,Logo size,"Small, Medium or Large size for the platform logo in Settings > Personalize.",1
+2026-11-27,Time zone per user,"Each user can have their own time zone, which overrides the group's on every page, chart, alert, History entry, message and PDF. Time zone lists show the current offset; summer and winter time follow by themselves.",4
+2026-11-27,Sign out when unused,"Master admin sets how long the website or phone app can be left unused before logging in again (15 minutes to 7 days, or Never; 1 hour by default). The login page says why.",3
+2026-11-27,Virtual sensors,"New sensors computed from a formula over other sensors (sum, average, difference, minimum, maximum and so on), with a live result while editing, alerts like a normal sensor and history of their values.",8
+2026-11-27,Virtual sensor guide,Short guide for virtual sensors with screenshots and a use-case diagram.,1
+2026-11-28,Help Center,"New Help page with guides for the signed-in role (master admin, super admin, admin, manager, user), a help button on every page, and Show me how tours that lead to the right page and point at each button step by step. In English and Hebrew.",8
+2026-11-28,Virtual sensors: follow-ups,"Master admin only for now. Inputs can only be sensors placed in the group's locations, and the picker shows each sensor's current value and status on hover.",3
+2026-11-28,Bluetooth devices,Unnamed Bluetooth devices that gateways hear nearby (UnknownXXXXXX RSSI) are no longer added as sensors.,1
+2026-11-28,SMS delivery check,"Tested SMS sending by sending the SMS gateway email to a test inbox and checked what is sent. Found the email account has reached its daily sending limit, mostly from a test sensor alerting every minute.",2

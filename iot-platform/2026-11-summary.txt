@@ -1,4 +1,4 @@
-IoT Platform — Work summary (29/10/2026 – 20/11/2026)
+IoT Platform — Work summary (29/10/2026 – 28/11/2026)
 
 29/10/2026   4 hours
     Added an average-value tile and a larger sensor title on the sensor
@@ -112,4 +112,57 @@ IoT Platform — Work summary (29/10/2026 – 20/11/2026)
     phones. Battery sensors shown as a % with a battery icon, and Check Now
     on the sensor menu.
 
-Total: 170 hours
+23/11/2026   2 hours
+    Sensor values on cards, the sensor page and the hover preview always use
+    the status color, green for OK. User page: Add User in Assigned
+    Locations opens Create User with the same group and locations already
+    ticked.
+
+24/11/2026   10 hours
+    Connected Devices, All Group Dashboard and the User page re-read opened
+    sensors' values every 30 seconds, so cards no longer turn gray while
+    their sensors are still reporting. Locations list: sortable Location
+    Name, Group, Sensors and Users columns, a Users column showing who is
+    assigned, and a right-click menu (long-press on phones) to open, edit or
+    add users. Sortable columns on Groups; Clear All Resolved and Send
+    notification on their own row on Alerts. User page: Edit Location and +
+    Add Location buttons.
+
+25/11/2026   10 hours
+    Alert emails get an Open sensor link that opens the sensor in the
+    Android app when installed, or on the website otherwise. Connected
+    Devices: correct sensor status counts, refreshed every minute, and a
+    status filter that shows only the matching sensors. Device MAC and
+    sensor ID on every sensor card; Trend chart value axis zooms to the
+    readings; card mini chart matches the hover preview. User page: + Add
+    Map button for the user's locations.
+
+26/11/2026   6 hours
+    Per-sensor chart timeframe, set from the sensor menu for one or many
+    sensors, used by the card chart, hover preview and Trend chart; Trend
+    chart draws straight lines between readings. Small, Medium or Large
+    platform logo size in Settings > Personalize.
+
+27/11/2026   16 hours
+    Time zone per user, overriding the group's on every page, chart, alert,
+    History entry, message and PDF, with summer and winter time handled
+    automatically. Sign out after a time without use (15 minutes to 7 days,
+    or Never; 1 hour by default), set by the master admin. Virtual sensors:
+    new sensors computed from a formula over other sensors, with a live
+    result while editing, alerts like a normal sensor and history of their
+    values. Short virtual sensor guide with screenshots and a use-case
+    diagram.
+
+28/11/2026   14 hours
+    Help Center: guides for the signed-in role (master admin, super admin,
+    admin, manager, user), a help button on every page, and Show me how
+    tours that lead to the right page and point at each button step by step,
+    in English and Hebrew. Virtual sensors are master admin only for now;
+    inputs can only be sensors placed in the group's locations, and the
+    picker shows each sensor's value and status on hover. Unnamed Bluetooth
+    devices heard by gateways (UnknownXXXXXX RSSI) are no longer added as
+    sensors. SMS delivery check: sent the SMS gateway email to a test inbox
+    to see what is sent, and found the email account has reached its daily
+    sending limit, mostly from a test sensor alerting every minute.
+
+Total: 228 hours
