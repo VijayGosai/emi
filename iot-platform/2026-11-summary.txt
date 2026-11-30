@@ -1,4 +1,4 @@
-IoT Platform — Work summary (29/10/2026 – 28/11/2026)
+IoT Platform — Work summary (29/10/2026 – 30/11/2026)
 
 29/10/2026   4 hours
     Added an average-value tile and a larger sensor title on the sensor
@@ -165,4 +165,18 @@ IoT Platform — Work summary (29/10/2026 – 28/11/2026)
     to see what is sent, and found the email account has reached its daily
     sending limit, mostly from a test sensor alerting every minute.
 
-Total: 228 hours
+29/11/2026   9 hours
+    PRTG migration: a reusable script that copies a customer's PRTG setup
+    into the platform through PRTG's API (groups, locations, gateways,
+    sensor names, users and who can see what), with a dry run that shows
+    what it will do first, and safe to run again. Cleared the old groups
+    and test users, ran it on the dev server, created passwords for the new
+    users with a PDF of their logins, and checked the super admin's access.
+
+30/11/2026   7 hours
+    Help Center covers every page and feature: 42 new guides (52 in all) in
+    10 areas, each shown only to the roles that can use it, with Show me how
+    tours, in English and Hebrew. Implementation log brought up to date with
+    a summary of the work since September.
+
+Total: 244 hours

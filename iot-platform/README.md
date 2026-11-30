@@ -4,9 +4,9 @@ Work on the IoT monitoring platform (web, server and mobile app).
 
 | Period | File | Hours |
 |---|---|---|
-| 29 Oct – 28 Nov 2026 | [2026-11.csv](2026-11.csv) | 228 |
+| 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 244 |
 
-## 29 Oct – 28 Nov 2026
+## 29 Oct – 30 Nov 2026
 
 | Date | Task | Details | Hours |
 |---|---|---|---|
@@ -74,7 +74,11 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 28 Nov | Virtual sensors: follow-ups | Master admin only for now. Inputs can only be sensors placed in the group's locations, and the picker shows each sensor's current value and status on hover. | 3 |
 | 28 Nov | Bluetooth devices | Unnamed Bluetooth devices that gateways hear nearby (UnknownXXXXXX RSSI) are no longer added as sensors. | 1 |
 | 28 Nov | SMS delivery check | Tested SMS sending by sending the SMS gateway email to a test inbox and checked what is sent. Found the email account has reached its daily sending limit, mostly from a test sensor alerting every minute. | 2 |
-| | **Total** | | **228** |
+| 29 Nov | PRTG migration script | Reusable script that copies a customer's PRTG setup into the platform through PRTG's API: groups, locations, gateways, sensor names, users and who can see what. A dry run shows what it will do before anything is saved, and running it again only adds what is missing. | 6 |
+| 29 Nov | PRTG migration | Cleared the old groups and test users, ran the migration on the dev server, created passwords for the new users with a PDF of their logins to hand out, and checked the super admin's access after the migration. | 3 |
+| 30 Nov | Help Center: every page | Guides for every page and feature: 42 new guides (52 in all) in 10 areas: getting started, groups and locations, dashboards and maps, sensors, devices, alerts, messages, history, users and settings. Each is shown only to the roles that can use it, with Show me how tours, in English and Hebrew. | 6 |
+| 30 Nov | Project documentation | Implementation log brought up to date with a summary of the work since September. | 1 |
+| | **Total** | | **244** |
 
 ## Adding entries
 
