@@ -25,23 +25,37 @@ IoT Platform — Work summary (29/10/2026 – 30/11/2026)
     their status color; started HTTP device support (readings over HTTP
     instead of MQTT).
 
-05/11/2026   11 hours
+05/11/2026   17 hours
     View on Map popup from any sensor, snap to grid in the map editor and
     Back to the previous page; admin test SMS; web-based HTTP sensor
     simulator (PRTG push format) for testing without hardware.
+    Android app: a sensor shows Disconnected only after the server confirms
+    its device is offline. Colored count badges and an All chip on each
+    location. Sensor page with the gauge range, the period's min/max and 6H
+    to 100D charts. Tapping an alert opens its sensor; mark read and remove
+    alerts. Hebrew sensor names correct in the PDF report.
 
-06/11/2026   12 hours
+06/11/2026   20 hours
     Finished HTTP devices: PRTG readings on port 5055, offline detection
     when a device goes silent and a per-owner removal timeout. Alert
     acknowledge, un-acknowledge, resolve and Clear now sync live between web
     and phone app, and users can switch their own email/SMS/push alerts on
     or off.
+    Android app: alert acknowledge, un-acknowledge, resolve and clear stay
+    in sync with the web, live. An alert's push is removed from the phone
+    once it is handled. Push, Email and SMS switches synced with the web.
+    Personalize: light/dark theme, English or Hebrew (right-to-left), text
+    size and start screen. Two new alert sounds.
 
-07/11/2026   12 hours
+07/11/2026   22 hours
     New messaging system: chats between master admin, super admins and their
     users, and announcements to chosen users, groups or locations, with live
     delivery, phone push and unread counts. Written Android app instructions
     for alert sync and location maps.
+    Android app: location maps in the app with live sensor boxes and
+    pinch-zoom. Messages: chats, announcements, unread counts, edit and
+    delete, and links to sensors and alerts. Tapping a message notification
+    opens it.
 
 08/11/2026   10 hours
     Fixed the repeated 504 errors caused by the server running out of
@@ -67,10 +81,25 @@ IoT Platform — Work summary (29/10/2026 – 30/11/2026)
     Device_key format. Fixed location pages showing 'page not found' and
     made the automatic restart safer.
 
-12/11/2026   3 hours
+12/11/2026   13 hours
     A sensor with a planned pause shows in blue and one click cancels the
     plan; saving sensor settings keeps a planned pause; the sensor preview
     no longer opens over the right-click menu.
+    Android app: alerts grouped into Group and Location boxes with Group and
+    Location filters, Mark read / Mark unread, and a phone notification
+    opens Alerts at that alert. Long-press a sensor: the web's pause
+    options, rename, acknowledge, view on map and send a message about it.
+    Announcement recipients as checklists with Select all.
+
+13/11/2026   10 hours
+    Android app: edit a sensor's notification rules in the app: pick a
+    template, change the Warning, Down and Unusual rules, gauge range and
+    unit, then save for this sensor or as a new template, with the same
+    checks as the web. Negative readings show the minus sign on the left.
+    sensor menu by role, as on the web: Settings, Watchlist, History and
+    Remove sensor for master and super admins. Watchlist page with live
+    values. Sensor history shows who paused, acknowledged or renamed it and
+    how long each pause or acknowledge lasted.
 
 14/11/2026   8 hours
     Production server set up: deployment kit (push from dev, release
@@ -85,11 +114,14 @@ IoT Platform — Work summary (29/10/2026 – 30/11/2026)
     Sensor status filters on the dashboards, and alert rows link to their
     sensor.
 
-18/11/2026   13 hours
+18/11/2026   19 hours
     Web pages fit phone screens. UI redesign to match the design boards:
     blue main color, light sidebar, phone bottom bar, dashboards, sensor and
     device pages, Alerts, History, Report, list pages, Messages, Settings
     and maps, plus a New/Standard sensor card design choice.
+    Android app: app moved to the production server. Sensors with no recent
+    reading show as Disconnected, as on the web. Master admin search finds
+    devices and sensors, not only groups.
 
 19/11/2026   3 hours
     UI redesign of all pop-up windows and confirmations to match the design
@@ -137,11 +169,14 @@ IoT Platform — Work summary (29/10/2026 – 30/11/2026)
     readings; card mini chart matches the hover preview. User page: + Add
     Map button for the user's locations.
 
-26/11/2026   6 hours
+26/11/2026   10 hours
     Per-sensor chart timeframe, set from the sensor menu for one or many
     sensors, used by the card chart, hover preview and Trend chart; Trend
     chart draws straight lines between readings. Small, Medium or Large
     platform logo size in Settings > Personalize.
+    Android app: dashboard values and statuses update by themselves: live
+    readings, every minute, after an alert changes and when returning to the
+    app. No need to press reload.
 
 27/11/2026   16 hours
     Time zone per user, overriding the group's on every page, chart, alert,
@@ -173,10 +208,14 @@ IoT Platform — Work summary (29/10/2026 – 30/11/2026)
     and test users, ran it on the dev server, created passwords for the new
     users with a PDF of their logins, and checked the super admin's access.
 
-30/11/2026   7 hours
+30/11/2026   19 hours
     Help Center covers every page and feature: 42 new guides (52 in all) in
     10 areas, each shown only to the roles that can use it, with Show me how
     tours, in English and Hebrew. Implementation log brought up to date with
     a summary of the work since September.
+    Android app: app connected to the dev server (dserver). Web app page in
+    the menu for master and super admins, signed in automatically. 30D and
+    100D charts drawn like the web, without flat lines. Gauge needle always
+    shown. Hebrew month names the right way round in the PDF report.
 
-Total: 244 hours
+Total: 310 hours
