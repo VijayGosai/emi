@@ -1,10 +1,10 @@
 IoT Platform — Work summary (01/12/2026 – 23/12/2026)
 
-01/12/2026   2 hours
+01/12/2026   1 hours
     Mobile app: new repository: Moved the Flutter app (Android and iOS) into
-    its own repository, shared with the client's team.
+    its own repository, shared with the vishaad.
 
-04/12/2026   10 hours
+04/12/2026   4 hours
     Remove Sensor and Factory Reset: Remove Sensor now takes a sensor off
     its location and makes it Unassigned: it keeps recording and its
     readings are kept, but its name, settings and alert rules are cleared.
@@ -18,7 +18,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     Sortable columns on the Connected Device List. Sensor counts and sorting
     in the group view and on the device and location sensor lists.
 
-07/12/2026   11 hours
+07/12/2026   6 hours
     Location and user pages: Manage menu moved next to Add Sensor on the
     location page. Sensor and device counts on the user page. Add Sensors
     sorted by type with select-all per type, and a fix for sensors that
@@ -38,18 +38,18 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     the same person is reused instead of duplicated, one shared starting
     password, and a CSV of every PRTG user with what happened to them.
 
-10/12/2026   4 hours
+10/12/2026   3 hours
     Mobile app: sensor menu for every user: Rename, Pause / Resume,
     Acknowledge, View on map and Send message on long-press for every user.
     Settings, Watchlist, History and Remove stay for master and super
     admins. Mobile app: development guide: Guide for setting up a new PC and
     for building, testing and publishing the app.
 
-11/12/2026   8 hours
+11/12/2026   7 hours
     Mobile app: iOS version: iPhone and iPad version of the app, built and
     tested on an iPad.
 
-12/12/2026   18 hours
+12/12/2026   10 hours
     Notification test buttons: Test buttons for email, SMS and push on a
     user's page, with the result shown under each. Device page, phone cards
     and device search: Device page shows Disconnected the same way as the
@@ -65,7 +65,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     Apple signing and the Apple push key, and fixed the iOS app never
     handing its push address to Firebase.
 
-13/12/2026   14 hours
+13/12/2026   6 hours
     Push notifications: iPhone sounds: Push messages are sent to each phone
     separately so iPhones play the alert sound the user chose. Alert updates
     reach iPhones silently in the background, and failed pushes are logged.
@@ -77,7 +77,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     iOS size, Hebrew by default, and Privacy policy and Terms links in the
     side menu, as both stores require.
 
-14/12/2026   8 hours
+14/12/2026   4 hours
     Push notifications: message sound: Chat messages and announcements play
     the phone's message sound instead of the alert sound, on Android and
     iPhone. Mobile app: message sound: Chat messages get their own sound
@@ -87,7 +87,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     app IDs and the store release. Both repositories set to the same main
     branch.
 
-15/12/2026   11 hours
+15/12/2026   3 hours
     User and group backups: Back up, download, upload, restore and delete
     the data of a single user or group, with optional sensor readings and
     alert history. A restore leaves every other user and group alone and
@@ -95,7 +95,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     production server for sensors created by corrupted LoRa packets and
     listed them for clean-up.
 
-16/12/2026   13 hours
+16/12/2026   4 hours
     Migration from PRTG servers in Settings: New Settings section to migrate
     from several PRTG servers: scan each server, preview, then migrate the
     chosen groups and users, with rules for usernames already taken and a
@@ -104,7 +104,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     release builds: Release builds for Android and the iPad from the latest
     code, and a check that store builds start on the Production server.
 
-17/12/2026   2 hours
+17/12/2026   1 hours
     PRTG scan with a read-only login: The PRTG scan now works with a read-
     only PRTG account.
 
@@ -112,19 +112,19 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     Test email to every address: A user's test email also goes to their
     additional email addresses.
 
-19/12/2026   8 hours
+19/12/2026   2 hours
     Drag to reorder sensor cards: Sensor cards can be dragged into a new
     order everywhere and in any sort, by every user. Notification settings
     fixes: The repeat box no longer resets while editing. Notification
     settings for several sensors open the full form, filled in from the
     chosen template.
 
-20/12/2026   3 hours
+20/12/2026   2 hours
     PRTG scan of large servers: Fixed the server running out of memory when
     scanning a large PRTG server. Delete user from the list: Delete a user
     from the right-click menu on the Users list.
 
-21/12/2026   16 hours
+21/12/2026   4 hours
     PRTG migration: cancel, layout and Manual mode: A scan can be cancelled,
     each PRTG server has its own page with a simpler layout on PC and phone,
     and Manual mode migrates just the users typed by username. Replace
@@ -135,7 +135,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     through the super admin's own gateway, unless the master admin allows
     the platform's.
 
-22/12/2026   23 hours
+22/12/2026   3 hours
     Backups: restore a deleted user: Restoring a deleted user also gives
     back the users and groups it had created. AI assistants (MCP connector):
     Connect Claude or ChatGPT to the platform with the user's own login:
