@@ -154,4 +154,4 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     Production deployment: Deployed the latest work to the production server
     and checked it.
 
-Total: 157 hours
+Total: 66 hours
