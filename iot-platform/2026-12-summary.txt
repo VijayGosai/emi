@@ -1,5 +1,9 @@
 IoT Platform — Work summary (01/12/2026 – 23/12/2026)
 
+01/12/2026   2 hours
+    Mobile app: new repository: Moved the Flutter app (Android and iOS) into
+    its own repository, shared with the client's team.
+
 04/12/2026   10 hours
     Remove Sensor and Factory Reset: Remove Sensor now takes a sensor off
     its location and makes it Unassigned: it keeps recording and its
@@ -14,14 +18,18 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     Sortable columns on the Connected Device List. Sensor counts and sorting
     in the group view and on the device and location sensor lists.
 
-07/12/2026   6 hours
+07/12/2026   11 hours
     Location and user pages: Manage menu moved next to Add Sensor on the
     location page. Sensor and device counts on the user page. Add Sensors
     sorted by type with select-all per type, and a fix for sensors that
     could not be added. Sensor actions for end users: Admins, managers and
     users can now Check Now, pause, set the chart timeframe and rename
     sensors they can see, with server checks and new Help guides in English
-    and Hebrew.
+    and Hebrew. Mobile app: Production / Dev server switch: The master admin
+    switches the phone between the Production and Dev servers from the side
+    menu. The app signs out of the old server and in again on the new one
+    with the saved login. The login screen and menu show when the phone is
+    on Dev. New installs start on Production.
 
 08/12/2026   4 hours
     Sort sensors by type: New Sort: Type on every sensor list (battery,
@@ -30,7 +38,18 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     the same person is reused instead of duplicated, one shared starting
     password, and a CSV of every PRTG user with what happened to them.
 
-12/12/2026   10 hours
+10/12/2026   4 hours
+    Mobile app: sensor menu for every user: Rename, Pause / Resume,
+    Acknowledge, View on map and Send message on long-press for every user.
+    Settings, Watchlist, History and Remove stay for master and super
+    admins. Mobile app: development guide: Guide for setting up a new PC and
+    for building, testing and publishing the app.
+
+11/12/2026   8 hours
+    Mobile app: iOS version: iPhone and iPad version of the app, built and
+    tested on an iPad.
+
+12/12/2026   18 hours
     Notification test buttons: Test buttons for email, SMS and push on a
     user's page, with the result shown under each. Device page, phone cards
     and device search: Device page shows Disconnected the same way as the
@@ -41,17 +60,32 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     users, templates and pages as you type, with keyboard shortcuts. Push
     notifications: new Firebase project: Moved push notifications to the new
     Brain Sense Firebase project on the dev and production servers, with the
-    old keys kept for rollback.
+    old keys kept for rollback. Mobile app: push notifications on iPhone and
+    iPad: New Firebase project and new app IDs for Android and iOS. Set up
+    Apple signing and the Apple push key, and fixed the iOS app never
+    handing its push address to Firebase.
 
-13/12/2026   4 hours
+13/12/2026   14 hours
     Push notifications: iPhone sounds: Push messages are sent to each phone
     separately so iPhones play the alert sound the user chose. Alert updates
     reach iPhones silently in the background, and failed pushes are logged.
+    Mobile app: iOS alert sounds: iPhone and iPad play the alert sound
+    picked in the app, made louder. Tested on the iPad and the iPhone
+    simulator, including a test build on the Dev server. Written
+    instructions for the server change iOS sounds need. Mobile app: ready
+    for the stores: Name BRAIN-SENSE IoT, new GNS icon on every Android and
+    iOS size, Hebrew by default, and Privacy policy and Terms links in the
+    side menu, as both stores require.
 
-14/12/2026   2 hours
+14/12/2026   8 hours
     Push notifications: message sound: Chat messages and announcements play
     the phone's message sound instead of the alert sound, on Android and
-    iPhone.
+    iPhone. Mobile app: message sound: Chat messages get their own sound
+    (two to choose from in Profile & Settings), separate from the sensor
+    alert sound. Written instructions for the matching server change. Mobile
+    app: guide and repositories: Development guide updated for iOS, the new
+    app IDs and the store release. Both repositories set to the same main
+    branch.
 
 15/12/2026   11 hours
     User and group backups: Back up, download, upload, restore and delete
@@ -61,12 +95,14 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     production server for sensors created by corrupted LoRa packets and
     listed them for clean-up.
 
-16/12/2026   12 hours
+16/12/2026   13 hours
     Migration from PRTG servers in Settings: New Settings section to migrate
     from several PRTG servers: scan each server, preview, then migrate the
     chosen groups and users, with rules for usernames already taken and a
     downloadable list of logins. LoRa junk filter: Corrupted LoRa node keys
-    are ignored so they no longer create sensors or readings.
+    are ignored so they no longer create sensors or readings. Mobile app:
+    release builds: Release builds for Android and the iPad from the latest
+    code, and a check that store builds start on the Production server.
 
 17/12/2026   2 hours
     PRTG scan with a read-only login: The PRTG scan now works with a read-
@@ -99,7 +135,7 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     through the super admin's own gateway, unless the master admin allows
     the platform's.
 
-22/12/2026   20 hours
+22/12/2026   23 hours
     Backups: restore a deleted user: Restoring a deleted user also gives
     back the users and groups it had created. AI assistants (MCP connector):
     Connect Claude or ChatGPT to the platform with the user's own login:
@@ -109,10 +145,13 @@ IoT Platform — Work summary (01/12/2026 – 23/12/2026)
     up and restore everything they own, or one of their own users or groups,
     from Settings. The master admin can back up a whole super admin and
     bring back a deleted one with everything it had. Help guides in English
-    and Hebrew.
+    and Hebrew. Mobile app: sign-out confirmation: Sign Out asks first and
+    warns that the phone won't get push notifications after signing out.
+    Cancel is the default, so nobody signs out by accident. Merged in the
+    deployment team's store build changes.
 
 23/12/2026   1 hours
     Production deployment: Deployed the latest work to the production server
     and checked it.
 
-Total: 110 hours
+Total: 157 hours

@@ -5,7 +5,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | Period | File | Hours |
 |---|---|---|
 | 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 310 |
-| 1 – 23 Dec 2026 | [2026-12.csv](2026-12.csv) | 110 |
+| 1 – 23 Dec 2026 | [2026-12.csv](2026-12.csv) | 157 |
 
 ## 29 Oct – 30 Nov 2026
 
@@ -94,23 +94,34 @@ Work on the IoT monitoring platform (web, server and mobile app).
 
 | Date | Task | Details | Hours |
 |---|---|---|---|
+| 1 Dec | Mobile app: new repository | Moved the Flutter app (Android and iOS) into its own repository, shared with the client's team. | 2 |
 | 4 Dec | Remove Sensor and Factory Reset | Remove Sensor now takes a sensor off its location and makes it Unassigned: it keeps recording and its readings are kept, but its name, settings and alert rules are cleared. Remove from dashboard only hides it. New Sensor Factory Reset clears everything set on a sensor but leaves it where it is. Sort sensor cards by saved order or by name on every dashboard. | 5 |
 | 4 Dec | Actions on selected sensors | Right-click a selection of sensor cards to act on all of them: Check Now, Settings (only changed boxes are saved to every sensor), notifications, pause, acknowledge, chart timeframe, watchlist, send message, remove from dashboard and Factory Reset. | 3 |
 | 4 Dec | Sorting and counts | Sortable columns on the Connected Device List. Sensor counts and sorting in the group view and on the device and location sensor lists. | 2 |
 | 7 Dec | Location and user pages | Manage menu moved next to Add Sensor on the location page. Sensor and device counts on the user page. Add Sensors sorted by type with select-all per type, and a fix for sensors that could not be added. | 3 |
 | 7 Dec | Sensor actions for end users | Admins, managers and users can now Check Now, pause, set the chart timeframe and rename sensors they can see, with server checks and new Help guides in English and Hebrew. | 3 |
+| 7 Dec | Mobile app: Production / Dev server switch | The master admin switches the phone between the Production and Dev servers from the side menu. The app signs out of the old server and in again on the new one with the saved login. The login screen and menu show when the phone is on Dev. New installs start on Production. | 5 |
 | 8 Dec | Sort sensors by type | New Sort: Type on every sensor list (battery, temperature, signal and so on). | 1 |
 | 8 Dec | PRTG import: usernames and user list | Taken usernames get a number so several PRTG servers can be imported, the same person is reused instead of duplicated, one shared starting password, and a CSV of every PRTG user with what happened to them. | 3 |
+| 10 Dec | Mobile app: sensor menu for every user | Rename, Pause / Resume, Acknowledge, View on map and Send message on long-press for every user. Settings, Watchlist, History and Remove stay for master and super admins. | 2 |
+| 10 Dec | Mobile app: development guide | Guide for setting up a new PC and for building, testing and publishing the app. | 2 |
+| 11 Dec | Mobile app: iOS version | iPhone and iPad version of the app, built and tested on an iPad. | 8 |
 | 12 Dec | Notification test buttons | Test buttons for email, SMS and push on a user's page, with the result shown under each. | 2 |
 | 12 Dec | Device page, phone cards and device search | Device page shows Disconnected the same way as the dashboard. Device and sensor ID on phone sensor cards and easier dragging. Connected Devices search finds devices by super admin and by Assigned/Unassigned. | 2 |
 | 12 Dec | Global search | One search box on the Overview page for the master admin that finds groups, locations, gateways, sensors, users, templates and pages as you type, with keyboard shortcuts. | 4 |
 | 12 Dec | Push notifications: new Firebase project | Moved push notifications to the new Brain Sense Firebase project on the dev and production servers, with the old keys kept for rollback. | 2 |
+| 12 Dec | Mobile app: push notifications on iPhone and iPad | New Firebase project and new app IDs for Android and iOS. Set up Apple signing and the Apple push key, and fixed the iOS app never handing its push address to Firebase. | 8 |
 | 13 Dec | Push notifications: iPhone sounds | Push messages are sent to each phone separately so iPhones play the alert sound the user chose. Alert updates reach iPhones silently in the background, and failed pushes are logged. | 4 |
+| 13 Dec | Mobile app: iOS alert sounds | iPhone and iPad play the alert sound picked in the app, made louder. Tested on the iPad and the iPhone simulator, including a test build on the Dev server. Written instructions for the server change iOS sounds need. | 6 |
+| 13 Dec | Mobile app: ready for the stores | Name BRAIN-SENSE IoT, new GNS icon on every Android and iOS size, Hebrew by default, and Privacy policy and Terms links in the side menu, as both stores require. | 4 |
 | 14 Dec | Push notifications: message sound | Chat messages and announcements play the phone's message sound instead of the alert sound, on Android and iPhone. | 2 |
+| 14 Dec | Mobile app: message sound | Chat messages get their own sound (two to choose from in Profile & Settings), separate from the sensor alert sound. Written instructions for the matching server change. | 4 |
+| 14 Dec | Mobile app: guide and repositories | Development guide updated for iOS, the new app IDs and the store release. Both repositories set to the same main branch. | 2 |
 | 15 Dec | User and group backups | Back up, download, upload, restore and delete the data of a single user or group, with optional sensor readings and alert history. A restore leaves every other user and group alone and takes a safety backup first. | 10 |
 | 15 Dec | LoRa junk sensors check | Checked the production server for sensors created by corrupted LoRa packets and listed them for clean-up. | 1 |
 | 16 Dec | Migration from PRTG servers in Settings | New Settings section to migrate from several PRTG servers: scan each server, preview, then migrate the chosen groups and users, with rules for usernames already taken and a downloadable list of logins. | 10 |
 | 16 Dec | LoRa junk filter | Corrupted LoRa node keys are ignored so they no longer create sensors or readings. | 2 |
+| 16 Dec | Mobile app: release builds | Release builds for Android and the iPad from the latest code, and a check that store builds start on the Production server. | 1 |
 | 17 Dec | PRTG scan with a read-only login | The PRTG scan now works with a read-only PRTG account. | 2 |
 | 18 Dec | Test email to every address | A user's test email also goes to their additional email addresses. | 1 |
 | 19 Dec | Drag to reorder sensor cards | Sensor cards can be dragged into a new order everywhere and in any sort, by every user. | 4 |
@@ -123,8 +134,9 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 22 Dec | Backups: restore a deleted user | Restoring a deleted user also gives back the users and groups it had created. | 2 |
 | 22 Dec | AI assistants (MCP connector) | Connect Claude or ChatGPT to the platform with the user's own login: they can read sensors, history and alerts the user may see. AI is off by default and switched on per user by the master or super admin. Ready on a separate branch, not live yet. | 10 |
 | 22 Dec | Super admin backups | Super admins back up and restore everything they own, or one of their own users or groups, from Settings. The master admin can back up a whole super admin and bring back a deleted one with everything it had. Help guides in English and Hebrew. | 8 |
+| 22 Dec | Mobile app: sign-out confirmation | Sign Out asks first and warns that the phone won't get push notifications after signing out. Cancel is the default, so nobody signs out by accident. Merged in the deployment team's store build changes. | 3 |
 | 23 Dec | Production deployment | Deployed the latest work to the production server and checked it. | 1 |
-| | **Total** | | **110** |
+| | **Total** | | **157** |
 
 ## Adding entries
 
