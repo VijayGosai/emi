@@ -5,6 +5,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | Period | File | Hours |
 |---|---|---|
 | 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 310 |
+| 1 – 23 Dec 2026 | [2026-12.csv](2026-12.csv) | 110 |
 
 ## 29 Oct – 30 Nov 2026
 
@@ -88,6 +89,42 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 30 Nov | Project documentation | Implementation log brought up to date with a summary of the work since September. | 1 |
 | 30 Nov | Mobile app: web app page, charts, gauge and PDF | App connected to the dev server (dserver). Web app page in the menu for master and super admins, signed in automatically. 30D and 100D charts drawn like the web, without flat lines. Gauge needle always shown. Hebrew month names the right way round in the PDF report. | 12 |
 | | **Total** | | **310** |
+
+## 1 – 23 Dec 2026
+
+| Date | Task | Details | Hours |
+|---|---|---|---|
+| 4 Dec | Remove Sensor and Factory Reset | Remove Sensor now takes a sensor off its location and makes it Unassigned: it keeps recording and its readings are kept, but its name, settings and alert rules are cleared. Remove from dashboard only hides it. New Sensor Factory Reset clears everything set on a sensor but leaves it where it is. Sort sensor cards by saved order or by name on every dashboard. | 5 |
+| 4 Dec | Actions on selected sensors | Right-click a selection of sensor cards to act on all of them: Check Now, Settings (only changed boxes are saved to every sensor), notifications, pause, acknowledge, chart timeframe, watchlist, send message, remove from dashboard and Factory Reset. | 3 |
+| 4 Dec | Sorting and counts | Sortable columns on the Connected Device List. Sensor counts and sorting in the group view and on the device and location sensor lists. | 2 |
+| 7 Dec | Location and user pages | Manage menu moved next to Add Sensor on the location page. Sensor and device counts on the user page. Add Sensors sorted by type with select-all per type, and a fix for sensors that could not be added. | 3 |
+| 7 Dec | Sensor actions for end users | Admins, managers and users can now Check Now, pause, set the chart timeframe and rename sensors they can see, with server checks and new Help guides in English and Hebrew. | 3 |
+| 8 Dec | Sort sensors by type | New Sort: Type on every sensor list (battery, temperature, signal and so on). | 1 |
+| 8 Dec | PRTG import: usernames and user list | Taken usernames get a number so several PRTG servers can be imported, the same person is reused instead of duplicated, one shared starting password, and a CSV of every PRTG user with what happened to them. | 3 |
+| 12 Dec | Notification test buttons | Test buttons for email, SMS and push on a user's page, with the result shown under each. | 2 |
+| 12 Dec | Device page, phone cards and device search | Device page shows Disconnected the same way as the dashboard. Device and sensor ID on phone sensor cards and easier dragging. Connected Devices search finds devices by super admin and by Assigned/Unassigned. | 2 |
+| 12 Dec | Global search | One search box on the Overview page for the master admin that finds groups, locations, gateways, sensors, users, templates and pages as you type, with keyboard shortcuts. | 4 |
+| 12 Dec | Push notifications: new Firebase project | Moved push notifications to the new Brain Sense Firebase project on the dev and production servers, with the old keys kept for rollback. | 2 |
+| 13 Dec | Push notifications: iPhone sounds | Push messages are sent to each phone separately so iPhones play the alert sound the user chose. Alert updates reach iPhones silently in the background, and failed pushes are logged. | 4 |
+| 14 Dec | Push notifications: message sound | Chat messages and announcements play the phone's message sound instead of the alert sound, on Android and iPhone. | 2 |
+| 15 Dec | User and group backups | Back up, download, upload, restore and delete the data of a single user or group, with optional sensor readings and alert history. A restore leaves every other user and group alone and takes a safety backup first. | 10 |
+| 15 Dec | LoRa junk sensors check | Checked the production server for sensors created by corrupted LoRa packets and listed them for clean-up. | 1 |
+| 16 Dec | Migration from PRTG servers in Settings | New Settings section to migrate from several PRTG servers: scan each server, preview, then migrate the chosen groups and users, with rules for usernames already taken and a downloadable list of logins. | 10 |
+| 16 Dec | LoRa junk filter | Corrupted LoRa node keys are ignored so they no longer create sensors or readings. | 2 |
+| 17 Dec | PRTG scan with a read-only login | The PRTG scan now works with a read-only PRTG account. | 2 |
+| 18 Dec | Test email to every address | A user's test email also goes to their additional email addresses. | 1 |
+| 19 Dec | Drag to reorder sensor cards | Sensor cards can be dragged into a new order everywhere and in any sort, by every user. | 4 |
+| 19 Dec | Notification settings fixes | The repeat box no longer resets while editing. Notification settings for several sensors open the full form, filled in from the chosen template. | 4 |
+| 20 Dec | PRTG scan of large servers | Fixed the server running out of memory when scanning a large PRTG server. | 2 |
+| 20 Dec | Delete user from the list | Delete a user from the right-click menu on the Users list. | 1 |
+| 21 Dec | PRTG migration: cancel, layout and Manual mode | A scan can be cancelled, each PRTG server has its own page with a simpler layout on PC and phone, and Manual mode migrates just the users typed by username. | 6 |
+| 21 Dec | Replace Device | Replace a broken device from the dashboard: each sensor keeps its name, settings and history and now reads from the new device. Also in the Manage menu, one button per device. | 6 |
+| 21 Dec | Users and SMS rules | Only a user with no group can be deleted. A super admin's groups send SMS only through the super admin's own gateway, unless the master admin allows the platform's. | 4 |
+| 22 Dec | Backups: restore a deleted user | Restoring a deleted user also gives back the users and groups it had created. | 2 |
+| 22 Dec | AI assistants (MCP connector) | Connect Claude or ChatGPT to the platform with the user's own login: they can read sensors, history and alerts the user may see. AI is off by default and switched on per user by the master or super admin. Ready on a separate branch, not live yet. | 10 |
+| 22 Dec | Super admin backups | Super admins back up and restore everything they own, or one of their own users or groups, from Settings. The master admin can back up a whole super admin and bring back a deleted one with everything it had. Help guides in English and Hebrew. | 8 |
+| 23 Dec | Production deployment | Deployed the latest work to the production server and checked it. | 1 |
+| | **Total** | | **110** |
 
 ## Adding entries
 
