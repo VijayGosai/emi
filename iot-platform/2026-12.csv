@@ -41,3 +41,7 @@ Date,Task,Details,Hours
 2026-12-22,Super admin backups,"Super admins back up and restore everything they own, or one of their own users or groups, from Settings. The master admin can back up a whole super admin and bring back a deleted one with everything it had. Help guides in English and Hebrew.",8
 2026-12-22,Mobile app: sign-out confirmation,"Sign Out asks first and warns that the phone won't get push notifications after signing out. Cancel is the default, so nobody signs out by accident. Merged in the deployment team's store build changes.",3
 2026-12-23,Production deployment,Deployed the latest work to the production server and checked it.,1
+2026-12-23,Connected Devices: remove from super admin,The master admin can take a device away from a super admin only while the device is not assigned to a group; the server now checks this too.,1
+2026-12-23,Sensor value decimals,Sensor cards show values with 2 decimal places by default. The number of decimals (0 to 4) is set in Settings > Personalize > Other. Deployed to production.,2
+2026-12-24,RF sensors: old values after reconnect,"Investigated RF sensor values that stayed after a sensor was disconnected, even after restart, reset, power cycle or Read now. When a device reconnects, values read before that now show as no data, so old values clear.",3
+2026-12-24,Test account and web simulator,Cleared the test user's sensors and added simulated sensors whose values are set from a web page. The simulator now needs a platform login and keeps the test devices online by sending every minute from the server.,3

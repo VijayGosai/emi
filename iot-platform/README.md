@@ -5,7 +5,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | Period | File | Hours |
 |---|---|---|
 | 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 310 |
-| 1 – 23 Dec 2026 | [2026-12.csv](2026-12.csv) | 157 |
+| 1 – 24 Dec 2026 | [2026-12.csv](2026-12.csv) | 166 |
 
 ## 29 Oct – 30 Nov 2026
 
@@ -90,7 +90,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 30 Nov | Mobile app: web app page, charts, gauge and PDF | App connected to the dev server (dserver). Web app page in the menu for master and super admins, signed in automatically. 30D and 100D charts drawn like the web, without flat lines. Gauge needle always shown. Hebrew month names the right way round in the PDF report. | 12 |
 | | **Total** | | **310** |
 
-## 1 – 23 Dec 2026
+## 1 – 24 Dec 2026
 
 | Date | Task | Details | Hours |
 |---|---|---|---|
@@ -136,7 +136,11 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 22 Dec | Super admin backups | Super admins back up and restore everything they own, or one of their own users or groups, from Settings. The master admin can back up a whole super admin and bring back a deleted one with everything it had. Help guides in English and Hebrew. | 8 |
 | 22 Dec | Mobile app: sign-out confirmation | Sign Out asks first and warns that the phone won't get push notifications after signing out. Cancel is the default, so nobody signs out by accident. Merged in the deployment team's store build changes. | 3 |
 | 23 Dec | Production deployment | Deployed the latest work to the production server and checked it. | 1 |
-| | **Total** | | **157** |
+| 23 Dec | Connected Devices: remove from super admin | The master admin can take a device away from a super admin only while the device is not assigned to a group; the server now checks this too. | 1 |
+| 23 Dec | Sensor value decimals | Sensor cards show values with 2 decimal places by default. The number of decimals (0 to 4) is set in Settings > Personalize > Other. Deployed to production. | 2 |
+| 24 Dec | RF sensors: old values after reconnect | Investigated RF sensor values that stayed after a sensor was disconnected, even after restart, reset, power cycle or Read now. When a device reconnects, values read before that now show as no data, so old values clear. | 3 |
+| 24 Dec | Test account and web simulator | Cleared the test user's sensors and added simulated sensors whose values are set from a web page. The simulator now needs a platform login and keeps the test devices online by sending every minute from the server. | 3 |
+| | **Total** | | **166** |
 
 ## Adding entries
 
