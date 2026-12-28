@@ -1,4 +1,4 @@
-IoT Platform — Work summary (01/12/2026 – 24/12/2026)
+IoT Platform — Work summary (01/12/2026 – 28/12/2026)
 
 01/12/2026   1 hours
     Mobile app: new repository: Moved the Flutter app (Android and iOS) into
@@ -169,4 +169,22 @@ IoT Platform — Work summary (01/12/2026 – 24/12/2026)
     login and keeps the test devices online by sending every minute from the
     server.
 
-Total: 71 hours
+25/12/2026   2 hours
+    Help Center guides: The Help Center guides now cover the whole
+    platform, in English and Hebrew.
+
+28/12/2026   4 hours
+    Location maps on phones: Location maps can be created and edited in
+    the phone browser: draw, upload a floor plan, place sensors, rename
+    and delete. Change Group popup: A new group can be created while
+    changing a user's group, with an option to move the user's
+    locations, sensors and devices to the new group. PRTG migration:
+    correct the groups: In Manual migration each user is listed under
+    the group they go into. A group can be changed to an existing or a
+    new one before the preview, for a whole group or a single user.
+    Groups and Location pages: A click anywhere on a group's row opens
+    it. The location page title shows the group and then the location,
+    in English and Hebrew. Cleared the test server's groups, locations
+    and users, after a backup, to test the migration.
+
+Total: 77 hours

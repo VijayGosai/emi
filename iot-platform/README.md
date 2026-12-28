@@ -5,7 +5,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | Period | File | Hours |
 |---|---|---|
 | 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 310 |
-| 1 – 24 Dec 2026 | [2026-12.csv](2026-12.csv) | 166 |
+| 1 – 28 Dec 2026 | [2026-12.csv](2026-12.csv) | 172 |
 
 ## 29 Oct – 30 Nov 2026
 
@@ -90,7 +90,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 30 Nov | Mobile app: web app page, charts, gauge and PDF | App connected to the dev server (dserver). Web app page in the menu for master and super admins, signed in automatically. 30D and 100D charts drawn like the web, without flat lines. Gauge needle always shown. Hebrew month names the right way round in the PDF report. | 12 |
 | | **Total** | | **310** |
 
-## 1 – 24 Dec 2026
+## 1 – 28 Dec 2026
 
 | Date | Task | Details | Hours |
 |---|---|---|---|
@@ -140,7 +140,12 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 23 Dec | Sensor value decimals | Sensor cards show values with 2 decimal places by default. The number of decimals (0 to 4) is set in Settings > Personalize > Other. Deployed to production. | 2 |
 | 24 Dec | RF sensors: old values after reconnect | Investigated RF sensor values that stayed after a sensor was disconnected, even after restart, reset, power cycle or Read now. When a device reconnects, values read before that now show as no data, so old values clear. | 3 |
 | 24 Dec | Test account and web simulator | Cleared the test user's sensors and added simulated sensors whose values are set from a web page. The simulator now needs a platform login and keeps the test devices online by sending every minute from the server. | 3 |
-| | **Total** | | **166** |
+| 25 Dec | Help Center guides | The Help Center guides now cover the whole platform, in English and Hebrew. | 2 |
+| 28 Dec | Location maps on phones | Location maps can be created and edited in the phone browser: draw, upload a floor plan, place sensors, rename and delete. | 1 |
+| 28 Dec | Change Group popup | A new group can be created while changing a user's group, with an option to move the user's locations, sensors and devices to the new group. | 1 |
+| 28 Dec | PRTG migration: correct the groups | In Manual migration each user is listed under the group they go into. A group can be changed to an existing or a new one before the preview, for a whole group or a single user. | 1 |
+| 28 Dec | Groups and Location pages | A click anywhere on a group's row opens it. The location page title shows the group and then the location, in English and Hebrew. Cleared the test server's groups, locations and users, after a backup, to test the migration. | 1 |
+| | **Total** | | **172** |
 
 ## Adding entries
 
