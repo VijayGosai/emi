@@ -5,7 +5,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | Period | File | Hours |
 |---|---|---|
 | 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 310 |
-| 1 – 28 Dec 2026 | [2026-12.csv](2026-12.csv) | 172 |
+| 1 – 28 Dec 2026 | [2026-12.csv](2026-12.csv) | 174 |
 
 ## 29 Oct – 30 Nov 2026
 
@@ -145,7 +145,8 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 28 Dec | Change Group popup | A new group can be created while changing a user's group, with an option to move the user's locations, sensors and devices to the new group. | 1 |
 | 28 Dec | PRTG migration: correct the groups | In Manual migration each user is listed under the group they go into. A group can be changed to an existing or a new one before the preview, for a whole group or a single user. | 1 |
 | 28 Dec | Groups and Location pages | A click anywhere on a group's row opens it. The location page title shows the group and then the location, in English and Hebrew. Cleared the test server's groups, locations and users, after a backup, to test the migration. | 1 |
-| | **Total** | | **172** |
+| 28 Dec | Mobile app: opening alerts from a notification | Tapping a notification on iPhone and iPad now opens Alerts at that alert, or the chat for a message, instead of the home screen, whether the app was closed, in the background or open. The Alerts screen shows a loading spinner instead of No alerts while alerts are still loading, on Android and iPhone. New Android and iOS builds. | 2 |
+| | **Total** | | **174** |
 
 ## Adding entries
 

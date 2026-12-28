@@ -173,7 +173,7 @@ IoT Platform — Work summary (01/12/2026 – 28/12/2026)
     Help Center guides: The Help Center guides now cover the whole
     platform, in English and Hebrew.
 
-28/12/2026   4 hours
+28/12/2026   6 hours
     Location maps on phones: Location maps can be created and edited in
     the phone browser: draw, upload a floor plan, place sensors, rename
     and delete. Change Group popup: A new group can be created while
@@ -185,6 +185,12 @@ IoT Platform — Work summary (01/12/2026 – 28/12/2026)
     Groups and Location pages: A click anywhere on a group's row opens
     it. The location page title shows the group and then the location,
     in English and Hebrew. Cleared the test server's groups, locations
-    and users, after a backup, to test the migration.
+    and users, after a backup, to test the migration. Mobile app: opening
+    alerts from a notification: Tapping a notification on iPhone and iPad
+    now opens Alerts at that alert, or the chat for a message, instead of
+    the home screen, whether the app was closed, in the background or open.
+    The Alerts screen shows a loading spinner instead of No alerts while
+    alerts are still loading, on Android and iPhone. New Android and iOS
+    builds.
 
-Total: 77 hours
+Total: 79 hours
