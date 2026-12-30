@@ -5,7 +5,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | Period | File | Hours |
 |---|---|---|
 | 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 310 |
-| 1 – 28 Dec 2026 | [2026-12.csv](2026-12.csv) | 174 |
+| 1 – 30 Dec 2026 | [2026-12.csv](2026-12.csv) | 183 |
 
 ## 29 Oct – 30 Nov 2026
 
@@ -90,7 +90,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 30 Nov | Mobile app: web app page, charts, gauge and PDF | App connected to the dev server (dserver). Web app page in the menu for master and super admins, signed in automatically. 30D and 100D charts drawn like the web, without flat lines. Gauge needle always shown. Hebrew month names the right way round in the PDF report. | 12 |
 | | **Total** | | **310** |
 
-## 1 – 28 Dec 2026
+## 1 – 30 Dec 2026
 
 | Date | Task | Details | Hours |
 |---|---|---|---|
@@ -146,7 +146,14 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 28 Dec | PRTG migration: correct the groups | In Manual migration each user is listed under the group they go into. A group can be changed to an existing or a new one before the preview, for a whole group or a single user. | 1 |
 | 28 Dec | Groups and Location pages | A click anywhere on a group's row opens it. The location page title shows the group and then the location, in English and Hebrew. Cleared the test server's groups, locations and users, after a backup, to test the migration. | 1 |
 | 28 Dec | Mobile app: opening alerts from a notification | Tapping a notification on iPhone and iPad now opens Alerts at that alert, or the chat for a message, instead of the home screen, whether the app was closed, in the background or open. The Alerts screen shows a loading spinner instead of No alerts while alerts are still loading, on Android and iPhone. New Android and iOS builds. | 2 |
-| | **Total** | | **174** |
+| 29 Dec | Group Map | A group can be opened as a tree of its locations, devices and sensors, with delete from the map. The owner of a group can be changed. | 1 |
+| 29 Dec | Bluetooth gateways: missed readings | Readings missed during an outage can be filled in afterwards from the records stored in the sensors. Switched on per server. | 1 |
+| 29 Dec | Edit User form | Edit User is one form with the same required fields as Create User. It shows the user's owner, and the master admin can change it. | 1 |
+| 30 Dec | Virtual sensors for super admins | Super admins can create and edit virtual sensors in their own groups. Help updated. | 1 |
+| 30 Dec | Platform Map | Every group on the platform as one tree with small sensor cards, search, filters and right-click actions, plus a wall screen and full screen. Super admins see their own groups only. | 2 |
+| 30 Dec | Sensor cards and selection | The notification template name shows on the sensor card and in its menu. Selected sensors are marked in green, and in red once the template is applied until selecting is finished. Fixed the too many requests error on the Users page. | 1 |
+| 30 Dec | System Health and watchdog | The platform checks its database, services, MQTT broker, internet, email, memory, disk and CPU every minute, and notifies the master admin and super admins when a problem starts and when it is fixed. A watchdog restarts a frozen service. New System Health page with history, limits and an on/off switch per person. | 2 |
+| | **Total** | | **183** |
 
 ## Adding entries
 

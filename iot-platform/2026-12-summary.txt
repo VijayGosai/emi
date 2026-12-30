@@ -1,4 +1,4 @@
-IoT Platform — Work summary (01/12/2026 – 28/12/2026)
+IoT Platform — Work summary (01/12/2026 – 30/12/2026)
 
 01/12/2026   1 hours
     Mobile app: new repository: Moved the Flutter app (Android and iOS) into
@@ -193,4 +193,29 @@ IoT Platform — Work summary (01/12/2026 – 28/12/2026)
     alerts are still loading, on Android and iPhone. New Android and iOS
     builds.
 
-Total: 79 hours
+29/12/2026   3 hours
+    Group Map: A group can be opened as a tree of its locations, devices and
+    sensors, with delete from the map. The owner of a group can be changed.
+    Bluetooth gateways: missed readings: Readings missed during an outage
+    can be filled in afterwards from the records stored in the sensors.
+    Switched on per server. Edit User form: Edit User is one form with the
+    same required fields as Create User. It shows the user's owner, and the
+    master admin can change it.
+
+30/12/2026   6 hours
+    Virtual sensors for super admins: Super admins can create and edit
+    virtual sensors in their own groups. Help updated. Platform Map: Every
+    group on the platform as one tree with small sensor cards, search,
+    filters and right-click actions, plus a wall screen and full screen.
+    Super admins see their own groups only. Sensor cards and selection: The
+    notification template name shows on the sensor card and in its menu.
+    Selected sensors are marked in green, and in red once the template is
+    applied until selecting is finished. Fixed the too many requests error
+    on the Users page. System Health and watchdog: The platform checks its
+    database, services, MQTT broker, internet, email, memory, disk and CPU
+    every minute, and notifies the master admin and super admins when a
+    problem starts and when it is fixed. A watchdog restarts a frozen
+    service. New System Health page with history, limits and an on/off
+    switch per person.
+
+Total: 88 hours
