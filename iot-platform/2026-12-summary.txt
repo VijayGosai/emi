@@ -173,7 +173,7 @@ IoT Platform — Work summary (01/12/2026 – 30/12/2026)
     Help Center guides: The Help Center guides now cover the whole
     platform, in English and Hebrew.
 
-28/12/2026   6 hours
+28/12/2026   4 hours
     Location maps on phones: Location maps can be created and edited in
     the phone browser: draw, upload a floor plan, place sensors, rename
     and delete. Change Group popup: A new group can be created while
@@ -193,7 +193,7 @@ IoT Platform — Work summary (01/12/2026 – 30/12/2026)
     alerts are still loading, on Android and iPhone. New Android and iOS
     builds.
 
-29/12/2026   3 hours
+29/12/2026   4 hours
     Group Map: A group can be opened as a tree of its locations, devices and
     sensors, with delete from the map. The owner of a group can be changed.
     Bluetooth gateways: missed readings: Readings missed during an outage
