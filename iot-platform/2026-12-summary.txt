@@ -235,4 +235,4 @@ IoT Platform — Work summary (01/12/2026 – 31/12/2026)
     the watchdog there. Updated the Help Center and the technical documents,
     and wrote a maintenance guide for the server.
 
-Total: 92 hours
+Total: 91 hours
