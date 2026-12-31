@@ -1,4 +1,4 @@
-IoT Platform — Work summary (01/12/2026 – 30/12/2026)
+IoT Platform — Work summary (01/12/2026 – 31/12/2026)
 
 01/12/2026   1 hours
     Mobile app: new repository: Moved the Flutter app (Android and iOS) into
@@ -218,4 +218,21 @@ IoT Platform — Work summary (01/12/2026 – 30/12/2026)
     service. New System Health page with history, limits and an on/off
     switch per person.
 
-Total: 88 hours
+31/12/2026   4 hours
+    Move users and locations between groups: A user can be moved to another
+    group or to a location in any group, and a whole location can be moved
+    to another group with its sensors, devices, maps and users. Search,
+    filters and Super Admins page: Search finds words in any order. Status
+    filters are on the page itself and several can be chosen at once. New
+    Super Admins page and a page for managing each one's devices. System
+    Health message times are set as a sentence. New users by a shared link:
+    + New User can now share a link with the client, who fills in their own
+    details and gets an account. The role, group and locations are set by
+    whoever makes the link. It works once, for 1, 7 or 30 days, and can be
+    cancelled. The form is in Hebrew and English and fits phones. Production
+    deployment, watchdog and documentation: Deployed the latest work to the
+    production server, after a database backup, and checked it. Installed
+    the watchdog there. Updated the Help Center and the technical documents,
+    and wrote a maintenance guide for the server.
+
+Total: 92 hours

@@ -5,7 +5,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | Period | File | Hours |
 |---|---|---|
 | 29 Oct – 30 Nov 2026 | [2026-11.csv](2026-11.csv) | 310 |
-| 1 – 30 Dec 2026 | [2026-12.csv](2026-12.csv) | 183 |
+| 1 – 31 Dec 2026 | [2026-12.csv](2026-12.csv) | 187 |
 
 ## 29 Oct – 30 Nov 2026
 
@@ -90,7 +90,7 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 30 Nov | Mobile app: web app page, charts, gauge and PDF | App connected to the dev server (dserver). Web app page in the menu for master and super admins, signed in automatically. 30D and 100D charts drawn like the web, without flat lines. Gauge needle always shown. Hebrew month names the right way round in the PDF report. | 12 |
 | | **Total** | | **310** |
 
-## 1 – 30 Dec 2026
+## 1 – 31 Dec 2026
 
 | Date | Task | Details | Hours |
 |---|---|---|---|
@@ -153,7 +153,11 @@ Work on the IoT monitoring platform (web, server and mobile app).
 | 30 Dec | Platform Map | Every group on the platform as one tree with small sensor cards, search, filters and right-click actions, plus a wall screen and full screen. Super admins see their own groups only. | 2 |
 | 30 Dec | Sensor cards and selection | The notification template name shows on the sensor card and in its menu. Selected sensors are marked in green, and in red once the template is applied until selecting is finished. Fixed the too many requests error on the Users page. | 1 |
 | 30 Dec | System Health and watchdog | The platform checks its database, services, MQTT broker, internet, email, memory, disk and CPU every minute, and notifies the master admin and super admins when a problem starts and when it is fixed. A watchdog restarts a frozen service. New System Health page with history, limits and an on/off switch per person. | 2 |
-| | **Total** | | **183** |
+| 31 Dec | Move users and locations between groups | A user can be moved to another group or to a location in any group, and a whole location can be moved to another group with its sensors, devices, maps and users. | 1 |
+| 31 Dec | Search, filters and Super Admins page | Search finds words in any order. Status filters are on the page itself and several can be chosen at once. New Super Admins page and a page for managing each one's devices. System Health message times are set as a sentence. | 1 |
+| 31 Dec | New users by a shared link | + New User can now share a link with the client, who fills in their own details and gets an account. The role, group and locations are set by whoever makes the link. It works once, for 1, 7 or 30 days, and can be cancelled. The form is in Hebrew and English and fits phones. | 1 |
+| 31 Dec | Production deployment, watchdog and documentation | Deployed the latest work to the production server, after a database backup, and checked it. Installed the watchdog there. Updated the Help Center and the technical documents, and wrote a maintenance guide for the server. | 1 |
+| | **Total** | | **187** |
 
 ## Adding entries
 
