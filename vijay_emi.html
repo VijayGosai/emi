@@ -176,7 +176,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--fm);min-height:100
 /* ── MODAL ── */
 .modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:200;align-items:flex-end;justify-content:center;backdrop-filter:blur(4px);}
 .modal-overlay.open{display:flex;}
-.modal{background:var(--surface);border:1px solid var(--border);border-radius:20px 20px 0 0;padding:20px 22px 36px;width:100%;max-width:500px;animation:su .22s ease;}
+.modal{background:var(--surface);border:1px solid var(--border);border-radius:20px 20px 0 0;padding:20px 22px 36px;width:100%;max-width:500px;max-height:90vh;overflow-y:auto;animation:su .22s ease;}
 @keyframes su{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
 .modal-drag{width:38px;height:4px;background:var(--border);border-radius:2px;margin:0 auto 18px;}
 .modal h3{font-family:var(--fh);font-size:17px;font-weight:800;margin-bottom:4px;}
@@ -445,14 +445,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--fm);min-height:100
       <div class="fg2">
         <div class="form-row"><label>Total EMIs</label><input type="number" id="s-total" placeholder="24"></div>
         <div class="form-row"><label>Start Month</label>
-          <select id="s-start">
-            <option value="jan">January</option><option value="feb">February</option>
-            <option value="mar">March</option><option value="apr">April</option>
-            <option value="may">May</option><option value="jun">June</option>
-            <option value="jul">July</option><option value="aug">August</option>
-            <option value="sep">September</option><option value="oct">October</option>
-            <option value="nov">November</option><option value="dec">December</option>
-          </select>
+          <select id="s-start"></select>
         </div>
       </div>
       <div class="form-row"><label>Priority</label>
@@ -566,8 +559,14 @@ if (sessionStorage.getItem('emi_auth')==='ok') {
 // ══════════════════════════════════════════════════════
 //  CONSTANTS
 // ══════════════════════════════════════════════════════
-const MONTHS      = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
-const MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+// 2026 keys stay as 'jan'..'dec' so saved payments still match; 2027 keys are 'jan27'..'dec27'
+const BASE_YEAR    = 2026;
+const YEARS        = [2026, 2027];
+const MONTH_KEYS   = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+const CAL_NAMES    = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MONTHS       = YEARS.flatMap(y => MONTH_KEYS.map(k => y===BASE_YEAR ? k : k+String(y).slice(2)));
+const MONTH_NAMES  = YEARS.flatMap(y => CAL_NAMES.map(n => `${n} ${y}`));
+const MONTH_SHORT  = YEARS.flatMap(y => CAL_NAMES.map(n => `${n.slice(0,3)} ${String(y).slice(2)}`));
 const COLORS = ['#f0c040','#4af0a0','#60a0f0','#f06060','#b060f0','#f0a060','#40e0f0','#f060c0','#80f060','#a0c0f0','#e0f040','#4060f0','#f0d080','#60f0c0','#8080f0','#f08080','#c080f0','#f0b060','#40f0b0','#6090f0'];
 
 // ══════════════════════════════════════════════════════
@@ -712,7 +711,7 @@ function renderDashboard() {
 
   // Month pills
   document.getElementById('month-pills').innerHTML = MONTHS.map((mk,i)=>
-    `<button class="month-pill ${mk===m?'active':''}" onclick="setMonth('${mk}')">${MONTH_NAMES[i].slice(0,3)}</button>`
+    `<button class="month-pill ${mk===m?'active':''}" onclick="setMonth('${mk}')">${MONTH_SHORT[i]}</button>`
   ).join('');
 
   document.getElementById('tbl-meta').textContent = `${pendingCount} pending · ${paidCount} paid · ${mName}`;
@@ -883,8 +882,8 @@ function renderTimeline() {
 
   for(let mi=0;mi<24;mi++){
     const mIdx=(curIdx+mi)%12;
-    const yr=2025+Math.floor((curIdx+mi)/12);
-    const mName=MONTH_NAMES[mIdx];
+    const yr=BASE_YEAR+Math.floor((curIdx+mi)/12);
+    const mName=CAL_NAMES[mIdx];
     const closing=lc.filter(l=>l.rem===1);
     const activeNow=lc.filter(l=>l.rem>0);
     const load=activeNow.reduce((s,l)=>s+l.emi,0);
@@ -970,7 +969,7 @@ function openPayModal(loanId) {
     else if(na) cls+=' na';
     else if(mk===_modalSel) cls+=' sel';
     return `<button class="${cls}" ${(done||na)?'disabled':''} onclick="selModalMonth('${mk}')" title="${na?'Loan not started':''}">
-      ${MONTH_NAMES[i].slice(0,3)}${na?'<br><span style="font-size:8px">N/A</span>':''}</button>`;
+      ${MONTH_SHORT[i]}${na?'<br><span style="font-size:8px">N/A</span>':''}</button>`;
   }).join('');
 
   document.getElementById('pay-modal').classList.add('open');
@@ -1102,6 +1101,8 @@ function clearHistory() {
 // ══════════════════════════════════════════════════════
 //  INIT — all functions defined above, safe to call now
 // ══════════════════════════════════════════════════════
+document.getElementById('s-start').innerHTML = MONTHS.map((mk,i)=>`<option value="${mk}">${MONTH_NAMES[i]}</option>`).join('');
+
 (async () => {
   // Show cached data immediately so the screen isn't blank
   if (sessionStorage.getItem('emi_auth') === 'ok') renderAll();
